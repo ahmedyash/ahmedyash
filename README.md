@@ -11,3 +11,5 @@ PrestaShop developer with 10+ years of experience, working with merchants and ag
 **Website:** https://prestashopexpert.com
 
 **Free tool:** [PrestaShop Speed Test](https://prestashopexpert.com/prestashop-speed-test/)
+
+**Free module:** [PrestaShop 9 Upgrade Checker](https://github.com/ahmedyash/prestashop-9-upgrade-checker), which checks how ready a store is for PrestaShop 9.
